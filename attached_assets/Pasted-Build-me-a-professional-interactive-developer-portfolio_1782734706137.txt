@@ -1,0 +1,59 @@
+Build me a professional, interactive developer portfolio website as a single HTML file with embedded CSS and JS. No frameworks, no external dependencies except Google Fonts and a CDN for any icons.
+
+PERSON: Thanmay Patel V — Associate Software Engineer at Accenture
+EMAIL: thanmaypatel.v29@gmail.com | MOBILE: +91 6361849708
+LINKEDIN: linkedin.com/in/thanmay-patel-v | GITHUB: github.com/Thanmay29 | LEETCODE: leetcode.com/u/thanmay29
+
+DESIGN DIRECTION:
+- Dark theme: background #0d0d0f, cards #111317, accent color: electric blue #3B82F6 with subtle teal highlights
+- Font: JetBrains Mono for headings (developer feel), Inter for body
+- Signature element: animated terminal/typewriter effect in the hero section — cycle through: "Backend Engineer", "Java & Spring Boot", "Kafka & Big Data", "Building at Scale"
+- Smooth scroll, subtle fade-in animations on scroll, glowing card hover effects
+- Clean grid layout, professional but exciting
+
+SECTIONS (in this order):
+
+1. HERO — Full viewport. Name in large JetBrains Mono. Animated typewriter subtitle. Short tagline: "Crafting scalable backend systems for high-throughput environments." Buttons: "View My Work" (scrolls to projects) and "Download Resume" (placeholder link). Floating particles or subtle grid pattern background.
+
+2. ABOUT — Two column: left is a styled terminal box showing fake CLI output about me (e.g. $ whoami → Thanmay Patel V, $ cat education.txt → DSCE, B.E. ISE, CGPA: 8.69, 2022–2025, $ cat location.txt → Mumbai (currently) → Bangalore (home)), right column is short bio text.
+
+3. SKILLS — Grouped skill chips/tags with icons:
+   - Backend: Java, Spring Boot, Spring MVC, Spring Security, RESTful APIs, JPA, Hibernate
+   - Data Engineering: Apache Kafka, Hadoop, HDFS, Apache Spark, Informatica
+   - Database: MySQL, SQL Query Optimization
+   - Cloud & DevOps: AWS (EC2, S3, RDS), Docker, Jenkins, CI/CD, GitHub
+   - CS Fundamentals: DSA, OOP, SOLID, Design Patterns, Agile/Scrum
+
+4. EXPERIENCE — Timeline style (vertical line, dot markers):
+   Card 1: Associate Software Engineer — Accenture, Mumbai | Feb 2026 – Present
+   - Worked on Bank of Baroda ACoE 2.0, a production analytics platform
+   - Built scalable Java microservices for high-throughput BFSI financial data processing
+   - Contributed to ETL pipelines, REST APIs, and internal tools across microservices
+   - Worked in DC–DR high availability infrastructure within Agile/Scrum sprints
+
+   Card 2: Associate Software Engineer Trainee — Accenture, Bengaluru | Nov 2025 – Feb 2026
+   - Developed 20+ RESTful APIs using Spring Boot + MySQL with JWT auth and Spring Security
+   - Deployed on AWS (EC2, S3, RDS), collaborated using Git and CI/CD pipelines
+   - Improved DB query performance using JPA/Hibernate
+
+5. PROJECTS — Card grid (2 columns):
+   Project 1: Bank of Baroda ACoE 2.0 – ETL Data Pipeline
+   Stack badge: Java · Kafka · Spark · Hadoop · HDFS · MySQL
+   Description: Production-grade ETL pipeline for real-time banking transactions from Finacle core banking. Built Java ingestion services publishing to Kafka topics. Kafka consumers with DLT fault-tolerant error handling for zero data loss. Spark processing across Hadoop cluster, results written to HDFS.
+
+   Project 2: Freelancer Platform
+   Stack badge: Java · Spring Boot · MySQL · AWS · JWT
+   GitHub link: github.com/Thanmay29
+   Description: Full backend platform connecting freelancers and clients. 20+ RESTful APIs with Spring Boot layered architecture. JWT + Spring Security RBAC across Admin, Client, Freelancer roles. Normalized MySQL schema (8+ tables) with JPA/Hibernate ORM.
+
+6. CONTACT — Clean section with email, LinkedIn, GitHub, LeetCode links as icon buttons. Short CTA: "Open to Java backend SDE roles in Bangalore."
+
+TECHNICAL REQUIREMENTS:
+- Single HTML file, all CSS and JS inline
+- Smooth scroll behavior
+- Intersection Observer for scroll-triggered fade-in animations
+- Typewriter effect loops through 4 roles in hero
+- Card hover: subtle glow (box-shadow with accent color)
+- Mobile responsive (hamburger menu on mobile)
+- Active nav link highlighting on scroll
+- NO placeholder lorem ipsum — use the real content above
